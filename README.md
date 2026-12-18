@@ -1,7 +1,7 @@
 # bad-usb
 A Bad USB PCB design for Day 3 of Hack Club Advent 2026!
 
-The challenge was an NFC Hacker Card, and since I already have one of those, I thought it would be fun to make a Bad USB instead. I discovered the handy CH552G and used that for the first time, which was nice.
+The challenge was an NFC Hacker Card, and since I already have one of those, I thought it would be fun to make a Bad USB instead. I discovered the handy CH552G and used that for the first time, which was nice. I also added a Yoda and some Force greetings, which fit perfectly!
 
 ## BOM
 | Item | Link | Price per Unit | Quantity |
@@ -17,7 +17,8 @@ PCB fabrication price:
 
 
 ## PCB
-<img width="107" height="322" alt="image" src="https://github.com/user-attachments/assets/4ac44439-e36b-466a-8745-7164c720e3df" />
+<img width="70" height="226" alt="image" src="https://github.com/user-attachments/assets/ae6de111-eb83-40e5-ba47-a9908b4dc596" />
+
 
 ## Schematic
 <img width="504" height="206" alt="image" src="https://github.com/user-attachments/assets/fa73d97b-621b-43de-901c-e911889cd444" />
