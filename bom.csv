@@ -1,0 +1,5 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+"C1, C2",0603,2,100nF,
+IC1,SO-16_3.9x9.9mm_P1.27mm,1,CH552G,
+J1,CONN_USB-AP-S-RA-SMT_ADM,1,USB-AP-S-RA-SMT,
+R1,0603,1,10kΩ,
